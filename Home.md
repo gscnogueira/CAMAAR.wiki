@@ -11,7 +11,8 @@
 
 ```
 Como um usuário da API para o SIGAA,
-Eu quero ter acesso ao site por meio de um login e uma senha, e ter acesso a um json contendo as informações sobre cada turma disponível para um usuário do SIGAA, sendo elas: nome da turma, código da disciplina, código da turma, semestre e horário
+Eu quero ter acesso ao site por meio de um login e uma senha e ter acesso a um json contendo as informações sobre cada turma disponível para 
+um usuário do SIGAA, sendo elas: nome da turma, código da disciplina, código da turma, semestre e horário
 Para que eu consiga ter acesso aos dados de cada uma dessas turmas.
 ``` 
 
@@ -32,8 +33,7 @@ Para que eu consiga ter acesso aos docentes de cada uma dessas turmas.
 - Scrum Master: Gabriel da Silva Corvino Nogueira
 - Product Owner: Eduardo Afonso da Silva Inacio
 
-## Quais funcionalidades serão desenvolvidas? Quais serão as regras de
-negócio para cada funcionalidade?
+## Quais funcionalidades serão desenvolvidas? Quais serão as regras de negócio para cada funcionalidade?
 
 Funcionalidades:
 
