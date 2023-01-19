@@ -50,8 +50,8 @@ O usuário da API não consegue acessar nenhuma aba diferente das turmas.
 
 Os alunos foram divididos por história, e foram responsáveis por criar a história e seus respectivos testes de aceitação:
 
-História 1 - Lucas Resende, Eduardo Afonso
-História 2 - Gabriel Nogueira e Tiago Fernandes
+- História 1 : Lucas Resende, Eduardo Afonso
+- História 2 : Gabriel Nogueira e Tiago Fernandes
 
 ## Qual a política de branching utilizada pelo grupo?
 
