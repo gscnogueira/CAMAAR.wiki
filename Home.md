@@ -1,10 +1,10 @@
 # Scrapper para SIGAA
 
 ## Alunos:
-Gabriel da Silva Corvino Nogueira - 18/0113330
-Tiago de Souza Fernandes - 18/0131818
-Eduardo Afonso da Silva Inácio - 22/1033920
-Lucas Resende Silveira Reis - 18/0144421
+- Gabriel da Silva Corvino Nogueira (18/0113330)
+- Tiago de Souza Fernandes - (18/0131818)
+- Eduardo Afonso da Silva Inácio - (22/1033920)
+- Lucas Resende Silveira Reis - (18/0144421)
 
 
 ## História 1
